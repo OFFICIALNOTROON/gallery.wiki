@@ -1,4 +1,4 @@
-Welcome to the gallery wiki!
+
 اسکریپت برای هک گالری 
 استفاده در ترمینال 
 نوشته شده توسط  notroon
